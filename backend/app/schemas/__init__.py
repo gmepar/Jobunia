@@ -8,6 +8,7 @@ from app.schemas.application import (
 )
 from app.schemas.blacklist import BlacklistBase, BlacklistCreate, BlacklistRead, BlacklistUpdate
 from app.schemas.job import JobBase, JobCreate, JobRead, JobUpdate
+from app.schemas.settings import SettingBase, SettingCreate, SettingRead, SettingUpdate
 
 __all__ = [
     "ApplicationBase",
@@ -22,4 +23,8 @@ __all__ = [
     "JobCreate",
     "JobRead",
     "JobUpdate",
+    "SettingBase",
+    "SettingCreate",
+    "SettingRead",
+    "SettingUpdate",
 ]
