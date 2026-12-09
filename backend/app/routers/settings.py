@@ -40,7 +40,7 @@ def _validate_and_normalize_setting(key: str, raw_value: str) -> str:
         lowered = value.lower()
         if lowered not in VALID_SEND_MODES:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail="send_mode must be either 'approve_queue' or 'autopilot'",
             )
         return lowered
@@ -49,7 +49,7 @@ def _validate_and_normalize_setting(key: str, raw_value: str) -> str:
         lowered = value.lower()
         if lowered not in VALID_BOOLEANS:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail="dry_run must be 'true' or 'false'",
             )
         return lowered
@@ -59,12 +59,12 @@ def _validate_and_normalize_setting(key: str, raw_value: str) -> str:
             parsed = int(value)
         except ValueError as exc:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail=f"{key} must be a positive integer",
             ) from exc
         if parsed < 1:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail=f"{key} must be >= 1",
             )
         return str(parsed)
@@ -74,12 +74,12 @@ def _validate_and_normalize_setting(key: str, raw_value: str) -> str:
             parsed = int(value)
         except ValueError as exc:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail="min_match_score must be an integer between 1 and 10",
             ) from exc
         if not 1 <= parsed <= 10:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail="min_match_score must be between 1 and 10",
             )
         return str(parsed)
@@ -89,12 +89,12 @@ def _validate_and_normalize_setting(key: str, raw_value: str) -> str:
             parsed = int(value)
         except ValueError as exc:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail="cooldown_days must be a non-negative integer",
             ) from exc
         if parsed < 0:
             raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail="cooldown_days must be >= 0",
             )
         return str(parsed)
@@ -132,7 +132,7 @@ def upsert_setting(
     clean_key = key.strip()
     if not clean_key or len(clean_key) > 100:
         raise HTTPException(
-            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
             detail="Setting key must be between 1 and 100 characters",
         )
 

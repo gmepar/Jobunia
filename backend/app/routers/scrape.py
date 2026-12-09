@@ -79,7 +79,7 @@ def run_scrape(
 
     if not normalized_sources:
         raise HTTPException(
-            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
             detail="At least one source must be specified.",
         )
 
