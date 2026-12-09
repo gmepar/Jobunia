@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "personal": {
+    "full_name": "Giorgi Beridze",
+    "full_name_ka": "გიორგი ბერიძე",
+    "headline": "Full-Stack Software Engineer (Python / TypeScript)",
+    "headline_ka": "Full-Stack პროგრამული უზრუნველყოფის ინჟინერი (Python / TypeScript)",
+    "email": "giorgi.beridze@example.com",
+    "phone": "+995 599 00 00 00",
+    "location": "Tbilisi, Georgia",
+    "location_ka": "თბილისი, საქართველო",
+    "links": {
+      "github": "https://github.com/gberidze",
+      "linkedin": "https://linkedin.com/in/gberidze",
+      "portfolio": "https://gberidze.dev"
+    }
+  },
+  "summary": {
+    "en": "Backend-focused full-stack engineer with 4+ years of experience building scalable APIs, data pipelines, and internal tools in Python, FastAPI, PostgreSQL, and React.",
+    "ka": "Full-Stack ინჟინერი 4+ წლიანი გამოცდილებით მასშტაბირებადი API-ების, მონაცემთა სერვისებისა და ვებ აპლიკაციების შექმნაში Python, FastAPI, PostgreSQL და React ტექნოლოგიებით."
+  },
+  "experience": [
+    {
+      "company": "Tbilisi FinTech Systems",
+      "role": "Senior Backend Engineer",
+      "location": "Tbilisi, Georgia (Hybrid)",
+      "start_date": "2023-03",
+      "end_date": "present",
+      "highlights": [
+        "Designed and maintained high-throughput FastAPI microservices processing 120k+ daily payment reconciliation events.",
+        "Reduced p95 API latency by 42% through PostgreSQL query optimization and Redis read-through caching.",
+        "Mentored 3 junior engineers and established automated pytest + Ruff CI pipelines."
+      ],
+      "technologies": ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Redis", "Docker"]
+    },
+    {
+      "company": "Caucasus Digital Labs",
+      "role": "Software Engineer",
+      "location": "Tbilisi, Georgia",
+      "start_date": "2021-01",
+      "end_date": "2023-02",
+      "highlights": [
+        "Built customer-facing React + TypeScript dashboards and REST APIs serving 18,000+ monthly active users.",
+        "Automated multi-source web data ingestion pipelines using Playwright and BeautifulSoup4."
+      ],
+      "technologies": ["TypeScript", "React", "Python", "Playwright", "SQLite", "Tailwind CSS"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "GeoTransit Open API",
+      "role": "Creator & Maintainer",
+      "url": "https://github.com/gberidze/geotransit-api",
+      "description": "Open-source real-time public transport schedule aggregator and GTFS feed validator for Tbilisi transit routes.",
+      "highlights": [
+        "Implemented bilingual Georgian/English route search with sub-30ms response times.",
+        "Achieved 94% unit test coverage with automated GitHub Actions verification."
+      ],
+      "technologies": ["Python", "FastAPI", "SQLite", "Pydantic", "GitHub Actions"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Tbilisi State University (TSU)",
+      "degree": "B.S. in Computer Science",
+      "location": "Tbilisi, Georgia",
+      "start_date": "2017-09",
+      "end_date": "2021-06",
+      "gpa": "3.7/4.0"
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "TypeScript", "JavaScript", "SQL"],
+    "backend": ["FastAPI", "SQLAlchemy", "Pydantic", "PostgreSQL", "SQLite", "REST APIs"],
+    "frontend": ["React", "Vite", "Tailwind CSS", "HTML5/CSS3"],
+    "tooling": ["Git", "Docker", "GitHub Actions", "pytest", "Ruff", "Playwright"]
+  },
+  "spoken_languages": [
+    {
+      "language": "Georgian",
+      "proficiency": "Native"
+    },
+    {
+      "language": "English",
+      "proficiency": "C1 (Fluent)"
+    }
+  ],
+  "preferences": {
+    "target_roles": ["Backend Engineer", "Python Developer", "Full-Stack Engineer"],
+    "work_modes": ["remote", "hybrid", "onsite"],
+    "preferred_locations": ["Tbilisi", "Remote"],
+    "min_salary_gel": 4500
+  }
+}
