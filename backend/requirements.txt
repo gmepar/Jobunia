@@ -1,0 +1,25 @@
+# Core web framework & server
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+
+# Database & validation
+sqlalchemy>=2.0.36,<3.0.0
+pydantic>=2.10.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Scraping & dynamic CV rendering
+httpx>=0.28.0,<1.0.0
+beautifulsoup4>=4.12.3,<5.0.0
+playwright>=1.49.0,<2.0.0
+jinja2>=3.1.4,<4.0.0
+
+# AI & Gmail integrations
+google-genai>=1.0.0,<2.0.0
+google-api-python-client>=2.150.0,<3.0.0
+google-auth-oauthlib>=1.2.1,<2.0.0
+google-auth-httplib2>=0.2.0,<1.0.0
+
+# Testing & code quality
+pytest>=8.3.0,<9.0.0
+ruff>=0.8.0,<1.0.0
