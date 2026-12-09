@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 
 from app.config import settings
 from app.database import get_db, init_db
+from app.routers import blacklist_router, jobs_router, scrape_router, settings_router
 
 
 @asynccontextmanager
@@ -52,6 +53,11 @@ def create_app() -> FastAPI:
             "send_mode": settings.send_mode,
             "dry_run": settings.dry_run,
         }
+
+    application.include_router(jobs_router)
+    application.include_router(scrape_router)
+    application.include_router(blacklist_router)
+    application.include_router(settings_router)
 
     return application
 
