@@ -1,0 +1,1 @@
+"""Jobunia backend application package."""
