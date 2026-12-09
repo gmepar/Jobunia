@@ -6,6 +6,7 @@ from app.schemas.application import (
     ApplicationRead,
     ApplicationUpdate,
 )
+from app.schemas.blacklist import BlacklistBase, BlacklistCreate, BlacklistRead, BlacklistUpdate
 from app.schemas.job import JobBase, JobCreate, JobRead, JobUpdate
 
 __all__ = [
@@ -13,6 +14,10 @@ __all__ = [
     "ApplicationCreate",
     "ApplicationRead",
     "ApplicationUpdate",
+    "BlacklistBase",
+    "BlacklistCreate",
+    "BlacklistRead",
+    "BlacklistUpdate",
     "JobBase",
     "JobCreate",
     "JobRead",
