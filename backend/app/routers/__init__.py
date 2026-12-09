@@ -1,6 +1,7 @@
 """FastAPI REST API routers for Jobunia."""
 
+from app.routers.blacklist import router as blacklist_router
 from app.routers.jobs import router as jobs_router
 from app.routers.scrape import router as scrape_router
 
-__all__ = ["jobs_router", "scrape_router"]
+__all__ = ["blacklist_router", "jobs_router", "scrape_router"]
