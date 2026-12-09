@@ -3,9 +3,10 @@
 import re
 from urllib.parse import urlparse
 
-# Matches standard email addresses while avoiding surrounding punctuation or adjacent text.
+# Matches standard email addresses cleanly even when followed by sentence punctuation.
 EMAIL_PATTERN = re.compile(
-    r"(?<![A-Za-z0-9._%+-])[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}(?![A-Za-z0-9._%+-])"
+    r"(?<![A-Za-z0-9._%+-])[A-Za-z0-9._%+-]+@"
+    r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}(?![A-Za-z0-9_-])"
 )
 MAILTO_PATTERN = re.compile(r"mailto:([^?\"'\s<>]+)", re.IGNORECASE)
 GEORGIAN_CHAR_PATTERN = re.compile(r"[\u10A0-\u10FF]")
